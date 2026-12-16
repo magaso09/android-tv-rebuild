@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Stream Rebuild</string>
+    <string name="home">Home</string>
+    <string name="featured">Featured</string>
+    <string name="popular">Popular now</string>
+    <string name="library">Library</string>
+    <string name="settings">Settings</string>
+    <string name="play">Play</string>
+    <string name="details">Details</string>
+</resources>
