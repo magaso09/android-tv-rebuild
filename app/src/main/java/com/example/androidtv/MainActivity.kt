@@ -58,6 +58,7 @@ private val catalog = listOf(
     Title("Wild Frequency", "Music documentary", Color(0xFF7D4F50)),
 )
 
+@OptIn(ExperimentalTvMaterial3Api::class)
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
